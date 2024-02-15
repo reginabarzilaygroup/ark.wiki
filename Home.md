@@ -9,7 +9,8 @@ Current models implemented are:
 # ark
 
 ## Standalone
-###### The following has been designed and tested on Mac and Linux. It should work on Windows as well, provided that conda and Docker are installed.
+
+The following has been designed and tested on Mac and Linux. It should work on Windows as well, provided that conda and Docker are installed.
 
 If you wish to run `ark` standalone (outside of a container), we recommend using a [conda](https://docs.conda.io/en/latest/) environment.
 
