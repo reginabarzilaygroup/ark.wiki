@@ -58,7 +58,6 @@ curl http://${HOST_IP}:5000
 This `empty` configuration doesn't serve any model, and if images are submitted will simply return an empty prediction. It is intended for testing.
 
 ## Build Docker Container
-### Empty
 
 To build a basic Docker container:
 ```
