@@ -3,3 +3,10 @@ This project contains a web server which accepts DICOM images and processes them
 Current models implemented are:  
 * [Mirai](https://github.com/reginabarzilaygroup/Mirai)  
 * [Sybil](https://github.com/reginabarzilaygroup/Sybil)
+
+Recommended reading order for pages on this wiki:
+1. [Home](wiki/Home)  
+2. [Setup](wiki/Setup)   
+3. [Predictions](wiki/Predictions)   
+4. [API Reference](wiki/API-Reference)   
+  
