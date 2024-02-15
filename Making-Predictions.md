@@ -16,6 +16,9 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/mirai:latest
 
+# Check that container is running, and get version
+curl http://localhost:5000/info
+
 # Download and unzip zip file with scripts
 curl -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip"
 tar -xf ark_predict.zip
@@ -23,9 +26,6 @@ tar -xf ark_predict.zip
 # Download example data
 curl -L -o mirai_demo_data.zip "https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=0"
 mkdir mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
-
-# Check server version
-curl http://localhost:5000/info
 
 # Submit images for prediction
 ./ark_predict.sh mirai_demo_data
