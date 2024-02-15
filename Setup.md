@@ -1,6 +1,6 @@
-# Standalone
+The following setup instructions have been designed and tested on Mac and Linux. It should work on recent versions of Windows as well, provided that conda and Docker are installed, as well as [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
-<span style="font-size:0.5em;">The following has been designed and tested on Mac and Linux. It should work on Windows as well, provided that conda and Docker are installed.</span>
+# Standalone
 
 If you wish to run `ark` standalone (outside of a container), we recommend using a [conda](https://docs.conda.io/en/latest/) environment.
 
