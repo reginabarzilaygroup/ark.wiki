@@ -10,13 +10,15 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 
 [Sybil example data](https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=0)
 
-## End to end example
-
-Download and unzip the `ark_predict.zip` package above.
+## Mirai end to end example
 
 ```bash
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/mirai:latest
+
+# Download and unzip zip file with scripts
+curl -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip"
+tar -xf ark_predict.zip
 
 # Download example data
 curl -L -o mirai_demo_data.zip "https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=0"
