@@ -1,5 +1,5 @@
 [Home]()  
-[Setup](wiki/Setup)   
-[Making Predictions](wiki/Making-Predictions)   
-[API Reference](wiki/API-Reference)   
+[Setup](Setup)   
+[Making Predictions](Making-Predictions)   
+[API Reference](API-Reference)   
   
