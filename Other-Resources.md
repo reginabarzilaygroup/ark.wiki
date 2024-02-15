@@ -1,5 +1,6 @@
 - [Docker](https://www.docker.com/)
   * [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/)
+- [Public MIT Jameel Clinic Docker containers](https://hub.docker.com/u/mitjclinic)
 - [Ark](https://github.com/reginabarzilaygroup/ark/wiki)
 - [Mirai source code](https://github.com/reginabarzilaygroup/Mirai)
 - [Sybil source code](https://github.com/reginabarzilaygroup/Sybil)
