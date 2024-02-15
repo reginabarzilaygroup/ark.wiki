@@ -1,6 +1,6 @@
 The following setup instructions have been designed and tested on Mac and Linux. It should work on recent versions of Windows as well, provided that conda and Docker are installed, as well as [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
-# Standalone
+# Standalone Use
 
 If you wish to run `ark` standalone (outside of a container), we recommend using a [conda](https://docs.conda.io/en/latest/) environment.
 
@@ -47,7 +47,9 @@ curl http://${HOST_IP}:5000
 
 This `empty` configuration doesn't serve any model, and if images are submitted will simply return an empty prediction. It is intended for testing.
 
-## Build Docker Container
+# Use with Docker
+
+## Build Empty Container
 
 To build a basic Docker container:
 ```
@@ -67,7 +69,7 @@ After starting the container, you can test that it has launched with the followi
 curl http://localhost:5000/info
 ```
 
-### Models
+## Build Container with Models
 Building the Docker images for Mirai or Sybil follows a similar process.
 
 Mirai:
