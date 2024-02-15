@@ -6,9 +6,9 @@ Example scripts for bash, batch, and powershell:
 
 Each of these scripts accepts a directory, host, and port as input. The script then submits every DICOM image in the input directory to the host, assuming that the ark server is running.
 
-[Mirai example data](https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=0)  
+[Mirai example data](https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=1)  
 
-[Sybil example data](https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=0)
+[Sybil example data](https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=1)
 
 ## Prediction using published container
 
@@ -26,7 +26,7 @@ curl -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files/142
 tar -xf ark_predict.zip
 
 # Download example data
-curl -L -o mirai_demo_data.zip "https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=0"
+curl -L -o mirai_demo_data.zip "https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=1"
 mkdir mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
 
 # Submit images for prediction
