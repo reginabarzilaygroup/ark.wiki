@@ -5,8 +5,10 @@ Current models implemented are:
 * [Sybil](https://github.com/reginabarzilaygroup/Sybil)
 
 Recommended reading order for pages on this wiki:
-1. [Home](wiki/Home)  
-2. [Setup](wiki/Setup)   
-3. [Predictions](wiki/Predictions)   
-4. [API Reference](wiki/API-Reference)   
+1. [Home]()  
+2. [Setup](Setup)   
+3. [Making Predictions](Making-Predictions)   
+4. [API Reference](API-Reference)   
+  
+ 
   
