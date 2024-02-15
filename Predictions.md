@@ -16,11 +16,11 @@ Download and unzip the `ark_predict.zip` package above.
 
 ```bash
 # Run published container
-docker --rm -d -p 5000:5000 mitjclinic/mirai:latest
+docker run --rm -d -p 5000:5000 mitjclinic/mirai:latest
 
 # Download example data
 curl -L -o mirai_demo_data.zip "https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=0"
-mkdir -p mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
+mkdir mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
 
 # Check server version
 curl http://localhost:5000/info
