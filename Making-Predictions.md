@@ -14,6 +14,32 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 
 Here we show an example of using the [Mirai](https://github.com/reginabarzilaygroup/Mirai) container to run prediction on a set of example data.
 
+
+### Graphical User Interface
+
+1. Launch the container. This can be done by the command line (below), or from [Docker Desktop](https://www.docker.com/products/docker-desktop/):
+
+![Screenshot 2024-05-07 at 10 33 07](https://github.com/reginabarzilaygroup/ark/assets/603941/50f083f3-1eb3-49a0-bd52-93a5d2e357b8)
+
+When running the container, make sure port 5000 is mapped.
+
+![Screenshot 2024-05-07 at 10 33 54](https://github.com/reginabarzilaygroup/ark/assets/603941/649146a7-f5e3-49b1-8501-c8f57a3363a8)
+
+2. Open a web browser, and enter
+`http://localhost:5000/home`
+
+![Screenshot 2024-05-07 at 10 35 06](https://github.com/reginabarzilaygroup/ark/assets/603941/945a0056-428a-460e-90ee-1e8a8c075e89)
+
+You should see a simple web site like the one above.
+
+3. Click the "Choose Files" button and select the DICOM images to analyze.
+
+4. The results will be displayed at the right, for example:
+
+![Screenshot 2024-05-07 at 10 36 41](https://github.com/reginabarzilaygroup/ark/assets/603941/d8bb4c8f-999b-4713-9515-475468de5f7b)
+
+### Command Line
+
 ```bash
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/mirai:latest
