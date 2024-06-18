@@ -2,26 +2,31 @@ The following setup instructions have been designed and tested on Mac and Linux.
 
 # Standalone Use
 
+## Initial setup, no model
+
 If you wish to run `ark` standalone (outside of a container), we recommend using a [conda](https://docs.conda.io/en/latest/) environment.
 
 * Install  
 
-```
-$ conda env create -f environment.yml
+```bash
+git clone https://github.com/reginabarzilaygroup/ark.git
+cd ark
+conda env create -f environment.yml
+pip install .
 ```
 
 * Start the server  
 
-```
-$ ark-run
+```bash
+ark-run-empty
 ```
 
 You should see a message indicating that a server has started, including a line like this:  
 
-```Listening at: http://0.0.0.0:5000```
+> Listening at: http://0.0.0.0:5000
 
 In a separate command prompt, run:
-```
+```bash
 curl http://localhost:5000/info
 ```
 
@@ -43,7 +48,20 @@ You can also test access from a different computer on the same network, although
 curl http://${HOST_IP}:5000
 ```
 
-This `empty` configuration doesn't serve any model, and if images are submitted will simply return an empty prediction. It is intended for testing.
+This "empty" configuration doesn't serve any model, and if images are submitted will simply return an empty prediction. It is intended for testing.
+
+## Install with a model
+
+To actually serve the Mirai model, install it alongside with ark:
+
+```bash
+# Install
+pip install ".[mirai]"
+# Launch
+ark-run-mirai
+```
+
+For sybil the process is the same, just replace "mirai" with "sybil". Note that the two models should not be installed in the same environment as they have different dependencies.
 
 # Use with Docker
 
@@ -54,28 +72,32 @@ To build a basic Docker container:
 docker build -f docker/empty.Dockerfile -t ark_empty .
 ```
 
-This container would run the server with the `empty` config.
+This container would run the server with the "empty" config.
 
 ## Run Container
 
 To run the published docker image:
 
-    docker run --rm -d -p 5000:5000 ark_empty
+```bash
+docker run --rm -d -p 5000:5000 ark_empty
+```
 
 After starting the container, you can test that it has launched with the following command:
-```
+
+```bash
 curl http://localhost:5000/info
 ```
 
 ## Build Container with Models
+
 Building the Docker images for Mirai or Sybil follows a similar process.
 
 Mirai:
-```
+```bash
 docker build -f docker/mirai.Dockerfile -t mirai .
 ```
 
 Sybil
-```
+```bash
 docker build -f docker/sybil.Dockerfile -t sybil .
 ```
