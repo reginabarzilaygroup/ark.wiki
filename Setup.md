@@ -79,5 +79,5 @@ docker build -f docker/mirai.Dockerfile -t mirai .
 
 Sybil
 ```
-docker build -f docker/sybil.Dockerfile -t mirai .
+docker build -f docker/sybil.Dockerfile -t sybil .
 ```
