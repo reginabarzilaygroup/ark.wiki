@@ -7,24 +7,22 @@ If you wish to run `ark` standalone (outside of a container), we recommend using
 * Install  
 
 ```
-conda env create -f environment.yml
+$ conda env create -f environment.yml
 ```
 
 * Start the server  
 
 ```
-python main.py --config api/configs/empty.json
+$ ark-run
 ```
 
-You should see a message indicating that a Flask server has started, including a line like this:  
+You should see a message indicating that a server has started, including a line like this:  
 
-```* Running on http://<HOST_IP>:5000 (Press CTRL+C to quit)```
-
-<HOST_IP> will be something like `192.168.1.123`
+```Listening at: http://0.0.0.0:5000```
 
 In a separate command prompt, run:
 ```
-curl http://localhost:5000
+curl http://localhost:5000/info
 ```
 
 This should return a response like:
@@ -56,7 +54,7 @@ To build a basic Docker container:
 docker build -f docker/empty.Dockerfile -t ark_empty .
 ```
 
-This container would run the Flask server with the `empty` config.
+This container would run the server with the `empty` config.
 
 ## Run Container
 
