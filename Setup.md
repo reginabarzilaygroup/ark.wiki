@@ -50,18 +50,33 @@ curl http://${HOST_IP}:5000
 
 This "empty" configuration doesn't serve any model, and if images are submitted will simply return an empty prediction. It is intended for testing.
 
-## Install with a model
+## Install with Mirai
 
 To actually serve the Mirai model, install it alongside with ark:
 
 ```bash
-# Install
+# Install ark with Mirai
+git clone https://github.com/reginabarzilaygroup/ark.git
+cd ark
+conda env create -f environment.yml
 pip install ".[mirai]"
 # Launch
 ark-run-mirai
 ```
 
-For sybil the process is the same, just replace "mirai" with "sybil". Note that the two models should not be installed in the same environment as they have different dependencies.
+## Install with Sybil
+
+For sybil the process is the same, just replace "mirai" with "sybil". Note that the two models should _not_ be installed in the same environment as they have different dependencies.
+
+```bash
+git clone https://github.com/reginabarzilaygroup/ark.git
+cd ark
+conda env create -f environment.yml
+# Install ark with Sybil
+pip install ".[sybil]"
+# Launch
+ark-run-sybil
+```
 
 # Use with Docker
 
@@ -92,12 +107,12 @@ curl http://localhost:5000/info
 
 Building the Docker images for Mirai or Sybil follows a similar process.
 
-Mirai:
+### Mirai:
 ```bash
 docker build -f docker/mirai.Dockerfile -t mirai .
 ```
 
-Sybil
+#### Sybil:
 ```bash
 docker build -f docker/sybil.Dockerfile -t sybil .
 ```
