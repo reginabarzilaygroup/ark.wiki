@@ -107,12 +107,12 @@ curl http://localhost:5000/info
 
 Building the Docker images for Mirai or Sybil follows a similar process.
 
-### Mirai:
+### Mirai
 ```bash
 docker build -f docker/mirai.Dockerfile -t mirai .
 ```
 
-### Sybil:
+### Sybil
 ```bash
 docker build -f docker/sybil.Dockerfile -t sybil .
 ```
