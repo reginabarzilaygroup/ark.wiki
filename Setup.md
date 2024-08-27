@@ -116,3 +116,17 @@ docker build -f docker/mirai.Dockerfile -t mirai .
 ```bash
 docker build -f docker/sybil.Dockerfile -t sybil .
 ```
+
+# Configuration Options
+
+Runtime configuration is done through environment variables. If running in a Docker container, these can be set on the [command line or through an env file](https://docs.docker.com/reference/cli/docker/container/run/#env). In Docker Desktop, they can be set under "Optional Settings".
+
+## ARK_SAVE_SCORES
+
+Default "false". Set to "true" to have Ark save the scores of every series processed. These can be downloaded with links on the home page (shown if ARK_SAVE_SCORES=true).
+
+*since version 0.7.0*
+
+## ARK_THREADS
+
+Default 4. Number of threads to use for CPU processing. Performance may improve somewhat if this is increased to the number of CPU cores on the machine.
