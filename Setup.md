@@ -119,7 +119,7 @@ docker build -f docker/sybil.Dockerfile -t sybil .
 
 # Configuration Options
 
-Runtime configuration is done through environment variables. If running in a Docker container, these can be set on the [command line or through an env file](https://docs.docker.com/reference/cli/docker/container/run/#env). In Docker Desktop, they can be set under "Optional Settings".
+Runtime configuration is done through environment variables. If running in a Docker container, these can be set on the [command line or through an env file](https://docs.docker.com/reference/cli/docker/container/run/#env). In Docker Desktop, they can be set under Optional Settings -> Environment Variables.
 
 ## ARK_SAVE_SCORES
 
