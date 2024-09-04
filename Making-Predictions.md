@@ -12,7 +12,7 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 
 ## Prediction using published container
 
-Here we show an example of using the [Mirai](https://github.com/reginabarzilaygroup/Mirai) container to run prediction on a set of example data.
+Here we show an example of using the [Mirai](https://github.com/reginabarzilaygroup/Mirai) container to run prediction on a set of example data. For Mirai, the container name is `mitjclinic/Mirai`. For [Sybil](https://github.com/reginabarzilaygroup/Sybil), the process is the same, just use container name `mitjclinic/Sybil`
 
 
 ### Graphical User Interface
